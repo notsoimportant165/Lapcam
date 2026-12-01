@@ -1,0 +1,21 @@
+# Python & virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Runtime config, state, logs & previews
+config.json
+state.json
+logs/
+*.log
+lapcam.ico
+
+# Google OAuth credentials & tokens (never commit)
+gdrive_token.json
+*client_secret*.json
+
+# Recorded video clips
+*.mp4
+*.mkv
+Saved_Clips/
